@@ -1,0 +1,20 @@
+[Unit]
+Description=Pilot Bot (Claude automation agent)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/home/tarunneeraj/.pilot/bin/pilot bot
+Restart=on-failure
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=pilot-bot
+
+Environment=HOME=/home/tarunneeraj
+Environment=PATH=/home/tarunneeraj/.pilot/bin:/home/tarunneeraj/.local/bin:/home/tarunneeraj/.bun/bin:/usr/local/bin:/usr/bin:/bin
+Environment=XDG_RUNTIME_DIR=/run/user/1000
+
+[Install]
+WantedBy=default.target

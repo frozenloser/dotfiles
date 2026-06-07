@@ -1,0 +1,20 @@
+# State / history / secrets — never commit these even if a future sync copies them in.
+config/fish/fish_variables
+config/fish/fish_variables*
+config/fish/fish_history
+config/fish/*.bak.*
+config/atuin/history.db
+config/atuin/key
+config/atuin/session
+config/**/*.log
+config/tmux/plugins/
+config/nvim/.git/
+**/.DS_Store
+
+# Claude Code — only rules/ and settings.json are tracked; never these:
+claude/.credentials.json
+claude/history.jsonl
+claude/projects/
+claude/sessions/
+claude/shell-snapshots/
+claude/telemetry/

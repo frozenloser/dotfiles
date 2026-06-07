@@ -1,0 +1,9 @@
+beekeeper-studio-bin
+google-chrome
+gruvbox-dark-gtk
+gruvbox-dark-icons-gtk
+intel-npu-driver
+nsnake
+pgadmin4-desktop
+planify
+visual-studio-code-insiders-bin

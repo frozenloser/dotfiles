@@ -1,0 +1,123 @@
+/* Gruvbox Dark Hard — rofi theme */
+
+* {
+    bg:       #1d2021;
+    bg-alt:   #3c3836;
+    fg:       #ebdbb2;
+    grey:     #928374;
+    yellow:   #fabd2f;
+    red:      #fb4934;
+    green:    #b8bb26;
+    blue:     #83a598;
+    aqua:     #8ec07c;
+    orange:   #fe8019;
+    purple:   #d3869b;
+
+    background-color: transparent;
+    text-color: @fg;
+    spacing: 0;
+}
+
+window {
+    width: 720px;
+    location: center;
+    anchor: center;
+    transparency: "real";
+    background-color: @bg;
+    border: 2px;
+    border-color: @yellow;
+    border-radius: 12px;
+    padding: 0;
+    children: [ mainbox ];
+}
+
+mainbox {
+    children: [ inputbar, message, listview, mode-switcher ];
+    spacing: 0;
+}
+
+inputbar {
+    padding: 14px 18px;
+    background-color: @bg-alt;
+    border-radius: 12px 12px 0 0;
+    children: [ prompt, entry ];
+    spacing: 12px;
+}
+
+prompt {
+    enabled: true;
+    text-color: @yellow;
+    font: "JetBrainsMono Nerd Font Bold 12";
+}
+
+entry {
+    placeholder: "Type to search…";
+    placeholder-color: @grey;
+    text-color: @fg;
+}
+
+listview {
+    columns: 1;
+    lines: 10;
+    cycle: true;
+    dynamic: true;
+    layout: vertical;
+    padding: 8px 0;
+    background-color: @bg;
+    spacing: 0;
+}
+
+element {
+    padding: 8px 18px;
+    spacing: 12px;
+    border-radius: 6px;
+    margin: 2px 8px;
+}
+
+element normal.normal       { background-color: transparent;    text-color: @fg; }
+element selected.normal     { background-color: @yellow;        text-color: @bg; }
+element alternate.normal    { background-color: transparent;    text-color: @fg; }
+element selected.active     { background-color: @yellow;        text-color: @bg; }
+element selected.urgent     { background-color: @red;           text-color: @bg; }
+element normal.urgent       { background-color: transparent;    text-color: @red; }
+element normal.active       { background-color: transparent;    text-color: @aqua; }
+
+element-icon {
+    size: 24px;
+    background-color: transparent;
+    vertical-align: 0.5;
+}
+
+element-text {
+    text-color: inherit;
+    background-color: transparent;
+    vertical-align: 0.5;
+    horizontal-align: 0.0;
+}
+
+mode-switcher {
+    spacing: 0;
+    background-color: @bg-alt;
+    border-radius: 0 0 12px 12px;
+}
+
+button {
+    padding: 8px 12px;
+    text-color: @grey;
+    horizontal-align: 0.5;
+}
+
+button selected {
+    text-color: @yellow;
+}
+
+message {
+    border-radius: 0;
+    padding: 8px 18px;
+    background-color: @bg-alt;
+}
+
+textbox {
+    text-color: @fg;
+    padding: 4px 0;
+}

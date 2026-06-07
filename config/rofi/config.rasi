@@ -1,0 +1,28 @@
+configuration {
+    modi: "drun,run,window,combi";
+    combi-modi: "window,drun,run";
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    display-drun: " Apps";
+    display-run:  " Run";
+    display-window: " Win";
+    display-combi: " All";
+    drun-display-format: "{name}";
+    sidebar-mode: false;
+    sort: true;
+    sorting-method: "fzf";
+    matching: "fuzzy";
+    terminal: "alacritty";
+    font: "JetBrainsMono Nerd Font 11";
+    show-match: true;
+    case-sensitive: false;
+    cycle: true;
+    kb-remove-to-eol: "";
+    kb-remove-to-sol: "";
+    kb-row-up:    "Up,Control+k";
+    kb-row-down:  "Down,Control+j";
+    kb-accept-entry: "Return";
+    kb-cancel: "Escape";
+}
+
+@import "gruvbox-dark-hard.rasi"

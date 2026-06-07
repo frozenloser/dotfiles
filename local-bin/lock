@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+# Gruvbox Dark Hard themed i3lock-color wrapper.
+# Color format: RRGGBBAA (hex with alpha, no leading #).
+
+# Gruvbox palette
+BG=1d2021ff       # bg0_h
+BG_DIM=1d2021cc   # for bshl/keyhl backgrounds
+FG=ebdbb2ff       # fg
+YELLOW=fabd2fff   # input ring
+GREEN=b8bb26ff    # verifying
+RED=fb4934ff      # wrong
+GRAY=928374ff     # idle text
+BLUE=83a598ff
+TRANSPARENT=00000000
+
+exec i3lock \
+  --nofork \
+  --ignore-empty-password \
+  --show-failed-attempts \
+  --blur=5 \
+  --clock \
+  --indicator \
+  --radius=110 \
+  --ring-width=8 \
+  --time-str="%H:%M:%S" \
+  --date-str="%a, %d %B %Y" \
+  --time-font="JetBrainsMono Nerd Font" \
+  --date-font="JetBrainsMono Nerd Font" \
+  --layout-font="JetBrainsMono Nerd Font" \
+  --verif-font="JetBrainsMono Nerd Font" \
+  --wrong-font="JetBrainsMono Nerd Font" \
+  --time-size=42 \
+  --date-size=18 \
+  --layout-size=14 \
+  --verif-size=18 \
+  --wrong-size=18 \
+  --greeter-size=14 \
+  --time-color=$FG \
+  --date-color=$GRAY \
+  --layout-color=$BLUE \
+  --verif-color=$GREEN \
+  --wrong-color=$RED \
+  --greeter-color=$GRAY \
+  --inside-color=$BG_DIM \
+  --inside-ver-color=$BG_DIM \
+  --inside-wrong-color=$BG_DIM \
+  --ring-color=$YELLOW \
+  --ring-ver-color=$GREEN \
+  --ring-wrong-color=$RED \
+  --line-uses-inside \
+  --keyhl-color=$BLUE \
+  --bshl-color=$RED \
+  --separator-color=$TRANSPARENT \
+  --pointer=default

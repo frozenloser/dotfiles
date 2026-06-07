@@ -1,0 +1,12 @@
+# gsimplecal — popup calendar
+show_calendar = 1
+mark_today = 1
+show_week_numbers = 0
+header_font = JetBrainsMono Nerd Font 11
+
+# auto-dismiss on click outside
+close_on_unfocus = 1
+
+# anchor under the clock click
+external_viewer = gnome-calendar
+clock_format = %H:%M:%S
