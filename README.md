@@ -20,7 +20,7 @@ cd ~/dotfiles
 | Path | Contents |
 |------|----------|
 | `packages/pacman-explicit.txt` | 208 explicitly-installed native packages (`pacman -Qqen`) |
-| `packages/aur.txt` | 9 AUR packages (`pacman -Qqem`) |
+| `packages/aur.txt` | 10 AUR packages (`pacman -Qqem`, plus `pokemon-colorscripts-git` — the fish-greeting script, installed as a dep so it didn't show in the `-e` listing) |
 | `home/` | Top-level dotfiles → `$HOME` (`.bashrc`, `.zshrc`, `.profile`, `.gitconfig`, `.taskrc`, `.gtkrc-2.0`, `.nvmrc`, `.notify-osd`, `.fehbg`) |
 | `config/` | Selected `~/.config` subtrees (see below) |
 | `local-bin/lock` | Gruvbox-themed `i3lock-color` lock-screen wrapper → `~/.local/bin/lock` |

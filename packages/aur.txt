@@ -6,4 +6,5 @@ intel-npu-driver
 nsnake
 pgadmin4-desktop
 planify
+pokemon-colorscripts-git
 visual-studio-code-insiders-bin
